@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alkurt Çiçekçilik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Alkurt Çiçekçilik</h1>
+    <p>Bahçenize renk, yaşamınıza doğa katın.</p>
+
+    <svg viewBox="0 0 800 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+            <g id="cicekcizimi">
+                <circle cx="-11" r="11"/>
+                <circle cx="11" r="11"/>
+                <circle cy="-11" r="11"/>
+                <circle cy="11" r="11"/>
+                <circle r="7" fill="#f6c945"/>
+            </g>
+        </defs>
+
+        <path d="M0 140Q200 80 420 135T800 120V190H0Z" fill="#8fbf5a"/>
+
+        <path d="M70 190V120M150 190V80M250 190V130M380 190V95M520 190V135M640 190V85M730 190V120" stroke="#2f6b35" stroke-width="5"/>
+
+        <use href="#cicekcizimi" x="70" y="120" fill="#d6457a"/>
+        <use href="#cicekcizimi" x="150" y="80" fill="#fff"/>
+        <use href="#cicekcizimi" x="250" y="130" fill="#8a63c9"/>
+        <use href="#cicekcizimi" x="380" y="95" fill="#e8613c"/>
+        <use href="#cicekcizimi" x="520" y="135" fill="#fff"/>
+        <use href="#cicekcizimi" x="640" y="85" fill="#d6457a"/>
+        <use href="#cicekcizimi" x="730" y="120" fill="#8a63c9"/>
+
+        <path d="M0 170Q250 140 500 170T800 165V190H0Z" fill="#5f9a43"/>
+    </svg>
+</header>
+
+<main>
+
+    <label for="zemin">Zemin Türü</label>
+
+    <select id="zemin">
+        <option value="0">Mevcut Toprak (Ücretsiz)</option>
+        <option value="250">Toprak Hazırlama (250 TL/m²)</option>
+        <option value="350">Gübreli Toprak (350 TL/m²)</option>
+        <option value="250">Tohumla Çim Ekimi (250 TL/m²)</option>
+        <option value="550">Hazır Rulo Çim (550 TL/m²)</option>
+    </select>
+
+    <label for="metrekare">Bahçe Alanı (m²)</label>
+
+    <input type="number" id="metrekare"
+           min="1" placeholder="Örneğin: 20">
+
+    <label for="cicek">Çiçek Tercihi</label>
+
+    <select id="cicek">
+        <option value="0">Çiçek istemiyorum</option>
+        <option value="750">Papatya (750 TL/m²)</option>
+        <option value="800">Menekşe (800 TL/m²)</option>
+        <option value="1000">Lale (1.000 TL/m²)</option>
+        <option value="1200">Lavanta (1.200 TL/m²)</option>
+        <option value="1100">Sümbül (1.100 TL/m²)</option>
+        <option value="1500">Zambak (1.500 TL/m²)</option>
+        <option value="1400">Gül (1.400 TL/m²)</option>
+        <option value="1600">Ortanca (1.600 TL/m²)</option>
+    </select>
+
+    <button onclick="hesapla()">
+        Fiyatı Hesapla
+    </button>
+
+    <p id="sonuc" aria-live="polite"></p>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
